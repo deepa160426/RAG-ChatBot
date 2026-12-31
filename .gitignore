@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+API Keys.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.gradio/
