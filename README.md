@@ -8,7 +8,7 @@ chunk.py        ←→  Block 17
 index.py        ←→  Block 19 · step 1
 rag.py          ←→  Block 19 · step 2
 rerank.py       ←→  Block 20
-pdf_chat.py     ←→  Block 21 (mini project)
+doc_chat.py     ←→  Block 21 (mini project)
 ```
 
 ## Setup
